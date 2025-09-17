@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cadastro de Vaga</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <h1>Cadastro de Reserva de Vaga</h1>
+    <form id="cadastroForm">
+      <label>Placa do veículo: <input type="text" id="placa" required /></label
+      ><br />
+      <label
+        >Nome do proprietário:
+        <input type="text" id="proprietario" required /></label
+      ><br />
+      <label
+        >Número do apartamento:
+        <input type="text" id="apartamento" required /></label
+      ><br />
+      <label
+        >Bloco do apartamento: <input type="text" id="bloco" required /></label
+      ><br />
+      <label
+        >Modelo do veículo: <input type="text" id="modelo" required /></label
+      ><br />
+      <label>Cor do veículo: <input type="text" id="cor" required /></label
+      ><br />
+      <label>Número da vaga: <input type="number" id="vaga" required /></label
+      ><br />
+      <button type="submit">Salvar</button>
+    </form>
+
+    <p><a href="listar.html">Ir para vagas cadastradas/disponíveis</a></p>
+
+    <script src="script.js"></script>
+  </body>
+</html>
